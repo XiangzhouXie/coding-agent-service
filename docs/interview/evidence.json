@@ -1,0 +1,338 @@
+{
+  "query_parser_api_demo": {
+    "case_id": "synthetic-query-parser",
+    "before": {
+      "passed": 1,
+      "total": 5
+    },
+    "after": {
+      "passed": 5,
+      "total": 5
+    },
+    "verdict": "approved",
+    "accepted": true,
+    "repair_rounds": 1,
+    "recorded_responses": 9,
+    "total_tokens": 14925
+  },
+  "controlled_review_repair": {
+    "controller_seeded": true,
+    "preset_planner": true,
+    "first_fixed_acceptance": {
+      "passed": 5,
+      "total": 5
+    },
+    "first_verdict": "revise",
+    "final_fixed_acceptance": {
+      "passed": 5,
+      "total": 5
+    },
+    "final_verdict": "approved",
+    "extra_checks": {
+      "passed": 8,
+      "total": 8
+    },
+    "model_requests": 9
+  },
+  "historical_swebench_lite": {
+    "registered": 35,
+    "model_evaluated": 34,
+    "accepted": 19,
+    "accepted_in_one_round": 16,
+    "accepted_after_repair_feedback": 3,
+    "model_requests": 1251,
+    "recorded_tokens": 8401999,
+    "protocol": {
+      "task_input": "issue_only",
+      "repair_rounds": 3,
+      "repair_profile": {
+        "thinking": "disabled",
+        "max_tokens": 2048
+      },
+      "task_feedback": "Official baseline and bounded failed-test feedback provided; not a standard no-feedback leaderboard run.",
+      "grading": "Official SWE-bench scripts, log parser and F2P/P2P; immutable base plus full candidate patch."
+    },
+    "tasks": [
+      {
+        "instance_id": "django__django-13315",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 29,
+        "total_tokens": 112029
+      },
+      {
+        "instance_id": "django__django-13551",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 28,
+        "total_tokens": 120254
+      },
+      {
+        "instance_id": "django__django-13768",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 2,
+        "model_requests": 26,
+        "total_tokens": 99904
+      },
+      {
+        "instance_id": "django__django-14382",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 20,
+        "total_tokens": 75735
+      },
+      {
+        "instance_id": "django__django-14752",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 19,
+        "total_tokens": 66528
+      },
+      {
+        "instance_id": "django__django-14855",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 3,
+        "model_requests": 64,
+        "total_tokens": 391460
+      },
+      {
+        "instance_id": "django__django-15790",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 21,
+        "total_tokens": 68471
+      },
+      {
+        "instance_id": "django__django-15851",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 17,
+        "total_tokens": 56238
+      },
+      {
+        "instance_id": "django__django-16400",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 26,
+        "total_tokens": 123184
+      },
+      {
+        "instance_id": "django__django-16408",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 55,
+        "total_tokens": 456559
+      },
+      {
+        "instance_id": "django__django-16527",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 20,
+        "total_tokens": 80436
+      },
+      {
+        "instance_id": "django__django-16816",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 50,
+        "total_tokens": 288215
+      },
+      {
+        "instance_id": "django__django-16873",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 26,
+        "total_tokens": 110836
+      },
+      {
+        "instance_id": "django__django-17087",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 59,
+        "total_tokens": 408345
+      },
+      {
+        "instance_id": "matplotlib__matplotlib-23476",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 54,
+        "total_tokens": 496693
+      },
+      {
+        "instance_id": "matplotlib__matplotlib-25079",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 31,
+        "total_tokens": 208249
+      },
+      {
+        "instance_id": "matplotlib__matplotlib-25498",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 1,
+        "model_requests": 23,
+        "total_tokens": 173101
+      },
+      {
+        "instance_id": "matplotlib__matplotlib-26020",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 29,
+        "total_tokens": 322159
+      },
+      {
+        "instance_id": "pytest-dev__pytest-5413",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 59,
+        "total_tokens": 389851
+      },
+      {
+        "instance_id": "pytest-dev__pytest-5692",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 38,
+        "total_tokens": 159486
+      },
+      {
+        "instance_id": "pytest-dev__pytest-7168",
+        "accepted": false,
+        "verdict": "inconclusive",
+        "repair_rounds": 0,
+        "model_requests": 0,
+        "total_tokens": 0
+      },
+      {
+        "instance_id": "pytest-dev__pytest-9359",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 31,
+        "total_tokens": 182344
+      },
+      {
+        "instance_id": "scikit-learn__scikit-learn-10508",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 1,
+        "model_requests": 23,
+        "total_tokens": 136339
+      },
+      {
+        "instance_id": "scikit-learn__scikit-learn-13496",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 1,
+        "model_requests": 22,
+        "total_tokens": 163788
+      },
+      {
+        "instance_id": "scikit-learn__scikit-learn-13497",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 27,
+        "total_tokens": 132187
+      },
+      {
+        "instance_id": "sphinx-doc__sphinx-8282",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 49,
+        "total_tokens": 446729
+      },
+      {
+        "instance_id": "sphinx-doc__sphinx-8474",
+        "accepted": false,
+        "verdict": "inconclusive",
+        "repair_rounds": 3,
+        "model_requests": 53,
+        "total_tokens": 567336
+      },
+      {
+        "instance_id": "sympy__sympy-12454",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 46,
+        "total_tokens": 264693
+      },
+      {
+        "instance_id": "sympy__sympy-13437",
+        "accepted": false,
+        "verdict": "revise",
+        "repair_rounds": 3,
+        "model_requests": 43,
+        "total_tokens": 219994
+      },
+      {
+        "instance_id": "sympy__sympy-16792",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 30,
+        "total_tokens": 200825
+      },
+      {
+        "instance_id": "sympy__sympy-19487",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 27,
+        "total_tokens": 142048
+      },
+      {
+        "instance_id": "sympy__sympy-20442",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 3,
+        "model_requests": 62,
+        "total_tokens": 415577
+      },
+      {
+        "instance_id": "sympy__sympy-21055",
+        "accepted": true,
+        "verdict": "approved",
+        "repair_rounds": 1,
+        "model_requests": 29,
+        "total_tokens": 160513
+      },
+      {
+        "instance_id": "sympy__sympy-21627",
+        "accepted": false,
+        "verdict": "inconclusive",
+        "repair_rounds": 3,
+        "model_requests": 55,
+        "total_tokens": 713254
+      },
+      {
+        "instance_id": "sympy__sympy-24066",
+        "accepted": false,
+        "verdict": "inconclusive",
+        "repair_rounds": 3,
+        "model_requests": 60,
+        "total_tokens": 448639
+      }
+    ]
+  }
+}

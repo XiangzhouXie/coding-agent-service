@@ -1,0 +1,9 @@
+{
+  "case_id": "boltons-lru-348",
+  "source_dir": "repo",
+  "task": "修复 Boltons Issue #348 描述的缓存更新不一致问题。复现方式：创建 LRU 缓存，先设置 cache['a'] = 1，再设置 cache['a'] = 200。此时 cache['a'] 能读取 200，但 dict(cache)、cache.values() 和 cache.items() 仍然暴露旧值。要求更新已有键后，直接读取、get、字典转换、values 和 items 得到一致的新值，连续更新和 update(mapping) 也应正确。检查 LRI 和 LRU 的共享行为，同时保持正常插入、setdefault、删除后重建、容量限制，以及 LRI 按插入顺序淘汰、LRU 按访问顺序淘汰的现有语义。只修改 boltons/cacheutils.py。",
+  "allowed_files": ["boltons/cacheutils.py"],
+  "acceptance_script": "verify.py",
+  "expected_checks": 18,
+  "synthetic": false
+}

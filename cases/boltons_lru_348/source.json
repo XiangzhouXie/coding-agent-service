@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/mahmoud/boltons",
+  "issue": "https://github.com/mahmoud/boltons/issues/348",
+  "base_commit": "46599bc0d498dd8adc3aea833ce1445feed349dd",
+  "reference_fix_commit": "4815fc8dd1768da5f2d903846d2ab994aa57b0cf",
+  "archive_url": "https://codeload.github.com/mahmoud/boltons/tar.gz/46599bc0d498dd8adc3aea833ce1445feed349dd",
+  "archive_sha256": "94527d665505d7a144cab54fa44284817cbdb4d22091bad59b6839e1ad236083",
+  "snapshot": "repo contains the complete unmodified source archive at base_commit, including its license and original tests. No Git history is included.",
+  "acceptance": "verify.py is a locally authored development acceptance script based on the issue and existing cache behavior. It is not an upstream test suite or a held-out benchmark.",
+  "reference_validation": "The official fixed cacheutils.py is used only in a temporary reference workspace. It is not included in the case source snapshot."
+}

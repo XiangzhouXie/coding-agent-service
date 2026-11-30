@@ -1,0 +1,9 @@
+{
+  "case_id": "synthetic-query-parser",
+  "source_dir": "repo",
+  "task": "修复 querykit.py 中的 parse_query。输入是 URL query string，不含开头的问号。返回 dict[str, list[str]]，每个键的值始终是列表。保留重复参数的所有值及其顺序，保留空值，按标准 URL 规则处理百分号编码和加号，空输入返回 {}。只修改 querykit.py，不删除或修改验收规则。这是人为构造的练习题，不计入真实缺陷评测。",
+  "allowed_files": ["querykit.py"],
+  "acceptance_script": "verify.py",
+  "expected_checks": 5,
+  "synthetic": true
+}
